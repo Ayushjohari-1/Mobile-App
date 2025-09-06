@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* body{
+  background-color: rgb(21, 14, 14);  
+} */
+
+/* Remove default body margin and prevent horizontal scroll */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background: linear-gradient(135deg, #e0f7fa 0%, #f1f8e9 50%, #ffe0b2 100%);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif; /* optional, modern font */
+  margin: 0;
+  padding: 0;
+  color: #111827; /* dark text for readability */
+  transition: background 0.5s ease;
+}
+
+/* Optional: smooth gradient transition on hover or page load */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: -1;
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9, #ffe0b2);
+  opacity: 0.9;
+}body {
+  background: linear-gradient(135deg, #e0f7fa 0%, #f1f8e9 50%, #ffe0b2 100%);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif; /* optional, modern font */
+  margin: 0;
+  padding: 0;
+  color: #111827; /* dark text for readability */
+  transition: background 0.5s ease;
+}
+
+/* Optional: smooth gradient transition on hover or page load */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: -1;
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9, #ffe0b2);
+  opacity: 0.9;
+}
